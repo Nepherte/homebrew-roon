@@ -33,5 +33,5 @@ The source code is taken from upstream repositories.
 Big thanks to Jan Koudijs for providing roon-tui. Check out his
 [GitHub](https://github.com/TheAppgineer) profile.
 
-Big thanks to Rene Bouwmeester for providing Arco. Check out his
-[GitHub](https://github.com/renebouwmeester/arco) profile.
+Big thanks to René Bouwmeester for providing Arco. Check out his
+[GitHub](https://github.com/renebouwmeester) profile.
