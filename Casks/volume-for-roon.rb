@@ -1,11 +1,11 @@
 cask "volume-for-roon" do
-  version "1.7.1"
-  sha256 "c100e549f80ddd74856ca127444bb41b5e453565291973445c94439a3a687fd2"
+  version "1.7.2"
+  sha256 "99c4ed50e530c3c173a9029f97a6a94562ce45b189794b41cfd810f31c0ebf0b"
 
   url "https://github.com/lawrencebrown/volume-for-roon/releases/download/v#{version}/VolumeForRoon-#{version}.dmg"
   name "Volume for Roon"
   desc "Control Roon from the menu bar or a mini player"
-  homepage "https://volume-for-roon.lawrencebrown.eu"
+  homepage "https://volume-for-roon.lawrencebrown.eu/"
 
   livecheck do
     url :url
