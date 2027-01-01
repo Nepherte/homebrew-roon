@@ -1,6 +1,6 @@
 cask "volume-for-roon" do
-  version "1.7.2"
-  sha256 "99c4ed50e530c3c173a9029f97a6a94562ce45b189794b41cfd810f31c0ebf0b"
+  version "1.8.0"
+  sha256 "ff45c12ca54569d500797cc627cbe87c4036c3f02af33524da7c54b1ecf88a93"
 
   url "https://github.com/lawrencebrown/volume-for-roon/releases/download/v#{version}/VolumeForRoon-#{version}.dmg"
   name "Volume for Roon"
